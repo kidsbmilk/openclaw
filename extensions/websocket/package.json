@@ -1,0 +1,30 @@
+{
+  "name": "@openclaw/websocket",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@sinclair/typebox": "0.34.49",
+    "ws": "^8.20.0"
+  },
+  "devDependencies": {
+    "openclaw": "workspace:*"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "setupEntry": "./setup-entry.ts",
+    "channel": {
+      "id": "websocket",
+      "label": "WebSocket",
+      "selectionLabel": "WebSocket (plugin)",
+      "docsLabel": "websocket",
+      "blurb": "Custom WebSocket channel for connecting to your own server.",
+      "order": 200
+    },
+    "install": {
+      "npmSpec": "@openclaw/websocket"
+    }
+  }
+}

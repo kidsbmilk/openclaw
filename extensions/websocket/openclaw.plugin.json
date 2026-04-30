@@ -1,0 +1,12 @@
+{
+  "id": "websocket",
+  "channels": ["websocket"],
+  "channelEnvVars": {
+    "websocket": ["WEBSOCKET_URL", "WEBSOCKET_TOKEN"]
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}
